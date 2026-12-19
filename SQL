@@ -1,0 +1,38 @@
+SQL stands for Structured Query Langugage 
+
+used to communicate with the relational databases myswl , postgreSql , sql server , oracle 
+
+in DE sql is used to store retrive transform validate and update t=and analyse the data 
+
+SELECT * FROM customers;  to retrive data from a table 
+SELECT customer_id , name FROM customers; to retrive a particular columns from the table 
+
+WHERE  to find particuar colums For filtering the records 
+
+SELECT * FROM customers WHERE city = "Hyderabad";
+
+ORDER BY to sort  the data 
+SELECT * FROM orders ORDER BY amount ASC; 
+SELECT * FROM orders ORDER BY amount DSC;
+
+DISTINCT  - to retrive unique values from the tables 
+
+SELECT DISTINCT city FROM customers;
+
+
+AGGREGATE FUNCTIONS  SUM , COUNT , AVG , MAX ,MIN 
+
+SELECT COUNT(*) FROM customers;
+SELECT SUM(amount) FROM orders;
+SELECT AVG(amount) FROM orders;
+
+GROUP BY used to group records based on a column
+SELECT customer_id , SUM(amount) AS total_sales FROM orders GROUP BY customer_id ;  
+
+HAVING is used to filter the records 
+SELECT cstomer_id , SUM(amount) AS total sales FROM orders GROUP BY customer_id HAVING SUM(amount) > 2000;
+
+
+
+
+
