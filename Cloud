@@ -1,0 +1,12 @@
+Cloud Computing means using computing resources such as serveers , db , storage and processing services over internet rater than managing all infrasturcture yourself
+
+For DE cloud services are like 
+
+storng large amount of data .run etl pipelines , prcess large data sets  , schedule data workflows , monitor pipeline execution 
+
+there are three  : Azure , AWS , gcp 
+
+AZURE ( data factory -> to create , schedule and orchestrate data pipelines 
+         data lake factory --> used to store raw and processed data 
+         databricks --> data processing  spark workloads  
+         apache spark ---> distributed data processing engine 
