@@ -1,0 +1,28 @@
+Data engineering is the process of collecting , extracting , transforming , storing and delivdring th e data so that it can be used for reporting , analytics applicationas and AI 
+
+ex from an e commarce company it has 
+customer registrations, product purchases , pyments , product searches , website actiit , customers fedback 
+
+it can be from different sources and needs to be processed before busimess teamsn can use ut 
+
+ A DATA ENGINEER builds and maintains the systems that make this possible 
+
+ ETL is very very imp 
+
+ Extract - collects the data from different sourcses
+ Transform - Cleaning the data and validating and modifying the data 
+ Load  - Store the processed data in destination 
+
+ Extract  - get data from the API files and CSV files
+ Transform - cleaning , removing the duplicate values , missing values , date formats , validate order amounts 
+ Load - Store the all the records in PostgreSQL or a Data warehouse 
+
+ ETL vs ELT 
+
+traditional data intergration approach  vs common in modern cloud data plafroms
+
+ Data Pipelines means it is a sequence of process that moves data from one or more sources to destination 
+
+ API , CSV files to Extraction ( python api requests ) to TRANSFORMATION (python , sql , pandas)  to STORAGE (postgresql , data warehues ) to CONSUMPTION ( AI Applicatios ) 
+
+ An dE responsible for making sure these processes run correctly , reliably and efficiently
