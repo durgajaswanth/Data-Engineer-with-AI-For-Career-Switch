@@ -1,0 +1,36 @@
+Day 1 
+
+Python is a high level programming language used for automations ,AI , application development and Data Engineering 
+
+In DE it is used as Extracting data from FILES and API 
+Clean and Transform datasets
+Automating the repetative tasks
+Building ETL Pipelines
+Connec to db and Intergrating AI models and API 
+
+-------------------------------------------------------------------------
+Varaibles are used to store a value 
+
+name = "Jaswanth"
+age = "25"
+print(name) 
+
+Basically python itself identifies the data type we need not to define the data type to variable which stores the data 
+string , float , int , boolean , list , dict 
+
+name = "Jaswanth"
+print(type(name))
+
+Input from the users 
+name = input("Enter the Customer Name")
+age = int(input("Enter the Age of the Customer")
+print("Customer" : name)
+print("Age": age)
+
+
+Exx : customer = { "customer_id : 25" , "name : jaswanth" , "age : 25"} 
+print(customer["age"])
+print(customer["name"])
+
+------------------------------------------------------------------------------
+
